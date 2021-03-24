@@ -16,3 +16,5 @@ Select the entities tab and then select the Thing class. 'Thing' is the root cla
 **Triples -> Subject, Predicate, Object**
 
 Nithin 'Son of' Person
+
+[Github](https://github.com/Nithin46/ICP7)
