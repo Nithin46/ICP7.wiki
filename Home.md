@@ -14,7 +14,6 @@ Select the entities tab and then select the Thing class. 'Thing' is the root cla
  hasGender, hasSibling, hasSister, hasBrother, hasParent, hasMother, hasFather, hasChild, hasSon, hasFather
 
 **Triples -> Subject, Predicate, Object**
-
-Nithin 'Son of' Person
+ (Person, hasSon, Nithin)
 
 [Github](https://github.com/Nithin46/ICP7)
