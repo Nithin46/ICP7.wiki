@@ -15,4 +15,4 @@ Select the entities tab and then select the Thing class. 'Thing' is the root cla
 
 **Triples -> Subject, Predicate, Object**
 
-Nithin son of Person
+Nithin 'Son of' Person
