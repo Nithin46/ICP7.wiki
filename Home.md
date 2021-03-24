@@ -38,5 +38,3 @@ Final ontology using the steps mentioned above.
 **i. What you have learned from the ICP**
   
 In this ICP, I had learned how to create an ontology using the Protege tool and displaying the result on the web.
-
-[Github](https://github.com/Nithin46/ICP7)
